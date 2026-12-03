@@ -1,6 +1,18 @@
-# Exercice 3 : Créer un projet Java par exercice sous Eclipse, ex ici : « Base-Ex-Loop »
+# Base Ex Loop
 
-- 3.1 Trouvez le moyen de faire la même chose que dans l’exercice 2.3 sous Eclipse
-- 3.2 Que se passe-t-il si on saisit une valeur inattendue et comment régler ce problème ?
-- 3.3 Ajouter l’option selon laquelle vous pouvez reproduire l’action précédente autant de fois 
-qu’il y a d’arguments en ligne de commande puis tester le tout pour obtenir ce résultat :
+Exercice Java sur les boucles et la validation de saisie. Les deux programmes classent des entiers selon leur signe et leur parité. Dans les deux cas, zéro est traité comme positif et pair.
+
+## Utilisation
+
+Avec un JDK, depuis la racine :
+
+```bash
+javac -d out src/TestLoopUser.java src/TestNumberLoop.java
+java -cp out TestLoopUser
+java -cp out TestNumberLoop 10 -3 0
+```
+
+- [TestLoopUser.java](src/TestLoopUser.java) lit les entiers au clavier, signale les saisies invalides et s’arrête avec `q` ou `Q`.
+- [TestNumberLoop.java](src/TestNumberLoop.java) traite un entier par argument. Il affiche un message s’il manque les arguments ; une valeur non entière provoque une `NumberFormatException`.
+
+Aucune dépendance externe. Le dossier `out/` contient les fichiers compilés à partir des sources.
